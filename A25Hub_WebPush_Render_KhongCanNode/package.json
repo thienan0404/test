@@ -1,0 +1,14 @@
+{
+  "name": "a25hub-web-push-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Demo thông báo hệ thống cho A25 Hub bằng Web Push + Service Worker",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "web-push": "^3.6.7"
+  }
+}

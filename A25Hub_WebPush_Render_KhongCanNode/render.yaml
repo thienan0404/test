@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: a25hub-web-push-demo
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/status
+    autoDeploy: true

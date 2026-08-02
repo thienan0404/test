@@ -1,0 +1,76 @@
+A25 HUB WEB PUSH DEMO – ĐƯA LÊN RENDER KHÔNG CẦN CÀI NODE
+
+Bạn không cần cài Node.js trên máy. Render sẽ tự tạo môi trường Node.js,
+chạy npm install và npm start trên máy chủ của Render.
+
+PHẦN 1 – ĐƯA SOURCE LÊN GITHUB
+
+Cách đơn giản trên website GitHub:
+
+1. Đăng nhập GitHub.
+2. Bấm dấu + ở góc trên bên phải → New repository.
+3. Đặt tên: a25hub-web-push-demo
+4. Chọn Public hoặc Private.
+5. Bấm Create repository.
+6. Trong repository mới, chọn “uploading an existing file”.
+7. Giải nén file ZIP này trên máy.
+8. Mở thư mục a25hub_web_push_demo.
+9. Kéo toàn bộ file và thư mục bên trong lên GitHub:
+   - public
+   - package.json
+   - server.js
+   - render.yaml
+   - README.txt
+10. Bấm Commit changes.
+
+LƯU Ý:
+- Hãy tải NỘI DUNG bên trong thư mục lên gốc repository.
+- package.json và render.yaml phải nằm ngay ngoài cùng của repository.
+- Không cần tải thư mục node_modules.
+
+PHẦN 2 – DEPLOY TRÊN RENDER
+
+1. Mở Render Dashboard.
+2. Chọn New → Web Service.
+3. Chọn repository a25hub-web-push-demo.
+4. Render thường tự nhận cấu hình từ render.yaml.
+5. Nếu Render yêu cầu nhập thủ công:
+   - Language/Runtime: Node
+   - Build Command: npm install
+   - Start Command: npm start
+6. Chọn gói Free để thử.
+7. Bấm Create Web Service/Deploy Web Service.
+8. Khi trạng thái chuyển sang Live, mở URL dạng:
+   https://a25hub-web-push-demo.onrender.com
+
+PHẦN 3 – THỬ THÔNG BÁO NGOÀI TAB
+
+1. Mở URL Render bằng Chrome hoặc Edge trên máy tính.
+2. Bấm “Bật thông báo trên thiết bị này”.
+3. Trình duyệt hỏi quyền → chọn Cho phép.
+4. Bấm “Gửi thử sau 8 giây”.
+5. Chuyển sang tab khác hoặc đóng tab demo.
+6. Thông báo hệ thống sẽ xuất hiện.
+7. Bấm thông báo để mở lại trang A25 Hub.
+
+KIỂM TRA NẾU KHÔNG CÓ ÂM THANH
+
+Windows:
+- Settings → System → Notifications.
+- Bật Notifications.
+- Bật thông báo và âm thanh cho Google Chrome hoặc Microsoft Edge.
+- Kiểm tra Do not disturb đang tắt.
+- Kiểm tra trình duyệt không bị tắt tiếng trong Volume Mixer.
+
+Chrome/Edge:
+- Bấm biểu tượng ổ khóa cạnh địa chỉ trang.
+- Notifications → Allow.
+- Tải lại trang và đăng ký lại.
+
+GIỚI HẠN CỦA BẢN DEMO
+
+- Subscription được lưu tạm trong bộ nhớ máy chủ.
+- Khi dịch vụ Free khởi động lại, cần bấm bật thông báo lại.
+- Âm báo ngoài tab do Windows/macOS quản lý.
+- Khi tích hợp vào A25 Hub thật, subscription phải lưu trong database và gắn
+  với tài khoản, role và chi nhánh.
